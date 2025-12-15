@@ -1,0 +1,27 @@
+# Build outputs
+/target/
+/out/
+/build/
+
+# IDE configuration
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Compiled sources and archives
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
